@@ -1,0 +1,8 @@
+{
+  "name": "geo",
+  "version": "1.0.0",
+  "main": "main.js",
+  "dependencies": {
+    "@maxmind/geoip2-node": "^4.2.0"
+  }
+}
